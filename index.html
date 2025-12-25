@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+<title>Saif Elmasry Vape Store</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  height:100vh;
+  font-family:Arial, sans-serif;
+  background:url("IMG-20251225-WA0000.jpg") center/cover no-repeat;
+  overflow:hidden;
+}
+
+/* ===== العناوين ===== */
+.header{
+  text-align:center;
+  margin-top:10px;
+}
+.store{
+  font-size:22px;
+  color:#fff;
+  font-weight:bold;
+}
+.slogan{
+  font-size:16px;
+  color:#00ffcc;
+  animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+  from{text-shadow:0 0 5px #00ffcc}
+  to{text-shadow:0 0 14px #00ffcc}
+}
+
+/* ===== السوشيال ===== */
+.social{
+  position:absolute;
+  top:480px; /* مكان التيشيرت */
+  left:50%;
+  transform:translateX(-50%);
+  background:rgba(0,0,0,.55);
+  padding:8px 12px;
+  border-radius:14px;
+  display:flex;
+  gap:10px;
+}
+.social img{
+  width:34px;
+  cursor:pointer;
+}
+
+/* ===== المنتجات ===== */
+.products{
+  position:fixed;
+  top:110px;
+  width:78px;
+  height:320px;
+  overflow:hidden;
+}
+.right{right:6px}
+.left{left:6px}
+
+.track{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  animation:scroll 14s linear infinite;
+}
+.track img{
+  width:100%;
+  border-radius:10px;
+  transition:.3s;
+}
+.track img:active{
+  transform:scale(1.15);
+}
+
+@keyframes scroll{
+  from{transform:translateY(0)}
+  to{transform:translateY(-50%)}
+}
+
+/* ===== فيسبوك ===== */
+.fb-bg{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.7);
+  z-index:9;
+}
+.fb-box{
+  background:#111;
+  color:#fff;
+  width:85%;
+  max-width:300px;
+  margin:45% auto;
+  padding:20px;
+  border-radius:16px;
+  text-align:center;
+}
+.fb-box a{
+  display:block;
+  margin:10px 0;
+  padding:10px;
+  background:#1877f2;
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+}
+.fb-box button{
+  margin-top:8px;
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="store">Saif Elmasry Vape Store 🚭💨</div>
+  <div class="slogan">Stop Smoking Start Vaping</div>
+</div>
+
+<!-- السوشيال -->
+<div class="social">
+  <img src="facebook.png" onclick="openFB()">
+  <img src="whatsapp.png">
+  <img src="instagram.png">
+</div>
+
+<!-- منتجات يمين -->
+<div class="products right">
+  <div class="track">
+    <img src="product1.jpg">
+    <img src="product2.jpg">
+    <img src="product3.jpg">
+    <img src="product4.jpg">
+  </div>
+</div>
+
+<!-- منتجات شمال -->
+<div class="products left">
+  <div class="track">
+    <img src="product5.jpg">
+    <img src="product6.jpg">
+    <img src="product7.jpg">
+    <img src="product8.jpg">
+  </div>
+</div>
+
+<!-- اختيار الفيس -->
+<div class="fb-bg" id="fb">
+  <div class="fb-box">
+    <h3>اختار صفحة الفيسبوك</h3>
+    <a href="https://facebook.com" target="_blank">الصفحة الأولى</a>
+    <a href="https://www.facebook.com/profile.php?id=100067867912762" target="_blank">
+      الصفحة الثانية
+    </a>
+    <button onclick="closeFB()">إغلاق</button>
+  </div>
+</div>
+
+<script>
+function openFB(){document.getElementById("fb").style.display="block";}
+function closeFB(){document.getElementById("fb").style.display="none";}
+</script>
+
+</body>
+</html>
